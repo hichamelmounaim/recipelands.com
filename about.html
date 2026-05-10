@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | RecipeLands</title>
+  <meta name="description" content="Learn about RecipeLands, our mission to simplify home cooking, and the team behind our recipes and tools.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-icon">🍳</span> RecipeLands</a>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="blog.html">Recipes</a></li><li><a href="index.html#tools">Kitchen Tools</a></li><li><a href="about.html" class="active">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div></header>
+
+  <section class="page-hero"><div class="container hero-content">
+    <h1>About <span style="color:var(--primary);">RecipeLands</span></h1>
+    <p>Making home cooking fast, scientific, and delicious.</p>
+  </div></section>
+
+  <section class="content-page"><div class="container"><div class="content-body">
+    <h2>Our Mission</h2>
+    <p>At RecipeLands, we believe that cooking shouldn't be a chore you dread at 6:00 PM every night. We created this site for the busy home cook who wants delicious, healthy meals without spending two hours in the kitchen.</p>
+    
+    <h2>What We Believe In</h2>
+    <ul>
+      <li><strong>Speed and Simplicity:</strong> We specialize in 30-minute meals, one-pot dinners, and easy meal prep.</li>
+      <li><strong>The Science of Baking:</strong> Baking is chemistry. We teach you <em>why</em> recipes work, so you can bake with confidence.</li>
+      <li><strong>Useful Tools:</strong> We build free calculators and converters to take the math out of cooking.</li>
+    </ul>
+
+    <h2>Who We Are</h2>
+    <p>We are a team of passionate home cooks, developers, and food enthusiasts who want to share our best tips and tricks with you. Enjoy exploring our recipes!</p>
+  </div></div></section>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div><div class="logo"><span class="logo-icon">🍳</span> RecipeLands</div><p>Making home cooking fast, scientific, and delicious.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="blog.html">Recipes</a></li><li><a href="index.html#tools">Kitchen Tools</a></li><li><a href="about.html">About Us</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 RecipeLands.com. All rights reserved.</div>
+  </div></footer>
+  <script src="js/app.js"></script>
+
+  <style>
+    #cookie-consent {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: #111; color: #fff; padding: 15px;
+      text-align: center; z-index: 9999;
+      font-size: 0.9rem; display: flex;
+      justify-content: center; align-items: center; gap: 15px;
+    }
+    #cookie-consent button {
+      background: #fff; color: #111; border: none;
+      padding: 8px 15px; cursor: pointer; border-radius: 4px;
+      font-weight: bold;
+    }
+    #cookie-consent button:hover { background: #ddd; }
+  </style>
+  <div id="cookie-consent">
+    <span>We use cookies to improve your experience and serve personalized ads. By continuing, you agree to our privacy policy.</span>
+    <button onclick="document.getElementById('cookie-consent').style.display='none'">Accept</button>
+  </div>
+</body>
+</html>

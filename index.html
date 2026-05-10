@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RecipeLands | Fast Recipes & Cooking Tools</title>
+  <meta name="description" content="Discover 30-minute meals, baking tips, and free kitchen tools like our Ingredient Converter and Recipe Scaler.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo"><span class="logo-icon">🍳</span> RecipeLands</a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="blog.html">Recipes</a></li>
+        <li><a href="#tools">Kitchen Tools</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Delicious Meals in <span style="color:var(--primary);">30 Minutes</span></h1>
+      <p>Stop stressing over dinner. We provide fast, family-friendly recipes and free kitchen tools to make cooking a breeze.</p>
+      <div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+        <a href="blog.html" class="btn btn-primary">Browse Recipes</a>
+        <a href="#tools" class="btn btn-secondary">Use Free Kitchen Tools</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KITCHEN TOOLS -->
+  <section id="tools" class="tools-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Smart Kitchen Tools</h2>
+        <p>Convert cups to grams or scale a recipe up for a party without doing the math.</p>
+      </div>
+      
+      <div class="tool-container">
+        <div class="tool-tabs">
+          <button class="tab-btn active" data-target="converter">Ingredient Converter</button>
+          <button class="tab-btn" data-target="scaler">Recipe Scaler</button>
+        </div>
+
+        <!-- Converter Panel -->
+        <div id="converter" class="tool-panel active">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Ingredient</label>
+              <select id="ingredient">
+                <option value="flour">All-Purpose Flour</option>
+                <option value="sugar">Granulated Sugar</option>
+                <option value="brown_sugar">Brown Sugar (Packed)</option>
+                <option value="butter">Butter</option>
+                <option value="water">Water / Milk / Liquids</option>
+                <option value="cocoa">Cocoa Powder</option>
+                <option value="honey">Honey / Syrup</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Amount</label>
+              <input type="number" id="amount" value="1" step="0.25">
+            </div>
+            <div class="form-group">
+              <label>Convert From</label>
+              <select id="fromUnit">
+                <option value="cups">Cups</option>
+                <option value="grams">Grams</option>
+                <option value="ounces">Ounces</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Convert To</label>
+              <select id="toUnit">
+                <option value="grams" selected>Grams</option>
+                <option value="cups">Cups</option>
+                <option value="ounces">Ounces</option>
+              </select>
+            </div>
+          </div>
+          <button id="convertBtn" class="btn btn-primary" style="width:100%; margin-top:10px;">Calculate Conversion</button>
+          <div id="convertResult" class="result-box">Ready to convert.</div>
+        </div>
+
+        <!-- Scaler Panel -->
+        <div id="scaler" class="tool-panel">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Original Recipe Yield (Servings)</label>
+              <input type="number" id="origYield" value="4">
+            </div>
+            <div class="form-group">
+              <label>Target Yield (Servings)</label>
+              <input type="number" id="targetYield" value="6">
+            </div>
+            <div class="form-group">
+              <label>Ingredient Quantity</label>
+              <input type="number" id="origQty" placeholder="e.g. 2 for 2 cups">
+            </div>
+          </div>
+          <button id="scaleBtn" class="btn btn-primary" style="width:100%; margin-top:10px;">Scale Ingredient</button>
+          <div id="scaleResult" class="result-box" style="border-left-color:var(--accent);">Ready to scale.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST RECIPES -->
+  <section class="recipes-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Latest Recipes & Tips</h2>
+      </div>
+      
+      <div class="recipes-grid">
+        <a href="articles/30-minute-pasta.html" class="recipe-card">
+          <div class="card-img" style="background:#ffda79;">🍝</div>
+          <div class="card-body">
+            <span class="tag">Dinner</span>
+            <h3>One-Pot Garlic Parmesan Pasta</h3>
+            <p>Done in 20 minutes with zero prep. The ultimate weeknight lifesaver.</p>
+            <div class="card-footer"><span>⏱ 20 Min</span><span>Easy</span></div>
+          </div>
+        </a>
+
+        <a href="articles/baking-weight-vs-volume.html" class="recipe-card">
+          <div class="card-img" style="background:#ffb8b8;">⚖️</div>
+          <div class="card-body">
+            <span class="tag">Baking Guide</span>
+            <h3>Why You Must Weigh Your Flour</h3>
+            <p>The single biggest mistake home bakers make is using measuring cups. Here is why.</p>
+            <div class="card-footer"><span>⏱ 5 Min Read</span><span>Science</span></div>
+          </div>
+        </a>
+
+        <a href="articles/cast-iron-care.html" class="recipe-card">
+          <div class="card-img" style="background:#bdc3c7;">🍳</div>
+          <div class="card-body">
+            <span class="tag">Equipment</span>
+            <h3>How to Actually Clean Cast Iron</h3>
+            <p>Yes, you can use soap. Stop believing the myths and keep your skillet pristine.</p>
+            <div class="card-footer"><span>⏱ 4 Min Read</span><span>Tips</span></div>
+          </div>
+        </a>
+
+        <a href="articles/chicken-meal-prep.html" class="recipe-card">
+          <div class="card-img" style="background:#ffcccc;">🍗</div>
+          <div class="card-body">
+            <span class="tag">Meal Prep</span>
+            <h3>5 Days of Lunches from 1 Roast Chicken</h3>
+            <p>Buy one rotisserie chicken and make a week's worth of delicious, healthy lunches.</p>
+            <div class="card-footer"><span>⏱ 30 Min</span><span>Budget</span></div>
+          </div>
+        </a>
+
+        <a href="articles/perfect-chocolate-chip-cookies.html" class="recipe-card">
+          <div class="card-img" style="background:#cd84f1;">🍪</div>
+          <div class="card-body">
+            <span class="tag">Dessert</span>
+            <h3>The Secret to Chewy Cookies</h3>
+            <p>Melted butter vs. softened butter: what it does to your chocolate chip cookie texture.</p>
+            <div class="card-footer"><span>⏱ 45 Min</span><span>Intermediate</span></div>
+          </div>
+        </a>
+
+        <a href="articles/pantry-staples-guide.html" class="recipe-card">
+          <div class="card-img" style="background:#c56cf0;">🥫</div>
+          <div class="card-body">
+            <span class="tag">Basics</span>
+            <h3>10 Items Every Pantry Needs</h3>
+            <p>If you have these 10 staples, you are never more than 20 minutes away from a great dinner.</p>
+            <div class="card-footer"><span>⏱ 6 Min Read</span><span>Guide</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-icon">🍳</span> RecipeLands</div>
+          <p>Making home cooking fast, scientific, and delicious.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul><li><a href="blog.html">Recipes</a></li><li><a href="#tools">Kitchen Tools</a></li><li><a href="about.html">About Us</a></li></ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="sitemap-html.html">HTML Sitemap</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 RecipeLands.com. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+
+  <style>
+    #cookie-consent {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: #111; color: #fff; padding: 15px;
+      text-align: center; z-index: 9999;
+      font-size: 0.9rem; display: flex;
+      justify-content: center; align-items: center; gap: 15px;
+    }
+    #cookie-consent button {
+      background: #fff; color: #111; border: none;
+      padding: 8px 15px; cursor: pointer; border-radius: 4px;
+      font-weight: bold;
+    }
+    #cookie-consent button:hover { background: #ddd; }
+  </style>
+  <div id="cookie-consent">
+    <span>We use cookies to improve your experience and serve personalized ads. By continuing, you agree to our privacy policy.</span>
+    <button onclick="document.getElementById('cookie-consent').style.display='none'">Accept</button>
+  </div>
+</body>
+</html>
